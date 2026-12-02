@@ -1,0 +1,649 @@
+{
+  "closed_ball_cover_witnesses": [
+    {
+      "length": 3,
+      "size": 2,
+      "covered": 8,
+      "words_as_integers": [
+        0,
+        7
+      ]
+    },
+    {
+      "length": 4,
+      "size": 4,
+      "covered": 16,
+      "words_as_integers": [
+        0,
+        7,
+        8,
+        15
+      ]
+    },
+    {
+      "length": 5,
+      "size": 7,
+      "covered": 32,
+      "words_as_integers": [
+        0,
+        1,
+        2,
+        15,
+        23,
+        27,
+        28
+      ]
+    },
+    {
+      "length": 6,
+      "size": 12,
+      "covered": 64,
+      "words_as_integers": [
+        3,
+        5,
+        6,
+        8,
+        16,
+        31,
+        32,
+        47,
+        55,
+        57,
+        58,
+        60
+      ]
+    },
+    {
+      "length": 7,
+      "size": 16,
+      "covered": 128,
+      "words_as_integers": [
+        0,
+        7,
+        25,
+        30,
+        42,
+        45,
+        51,
+        52,
+        75,
+        76,
+        82,
+        85,
+        97,
+        102,
+        120,
+        127
+      ]
+    },
+    {
+      "length": 8,
+      "size": 32,
+      "covered": 256,
+      "words_as_integers": [
+        0,
+        7,
+        25,
+        30,
+        42,
+        45,
+        51,
+        52,
+        75,
+        76,
+        82,
+        85,
+        97,
+        102,
+        120,
+        127,
+        128,
+        135,
+        153,
+        158,
+        170,
+        173,
+        179,
+        180,
+        203,
+        204,
+        210,
+        213,
+        225,
+        230,
+        248,
+        255
+      ]
+    },
+    {
+      "length": 11,
+      "size": 192,
+      "covered": 2048,
+      "words_as_integers": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        17,
+        18,
+        20,
+        24,
+        33,
+        34,
+        36,
+        40,
+        47,
+        48,
+        64,
+        94,
+        115,
+        125,
+        128,
+        155,
+        183,
+        188,
+        192,
+        207,
+        213,
+        230,
+        233,
+        250,
+        256,
+        285,
+        310,
+        315,
+        320,
+        331,
+        343,
+        357,
+        366,
+        376,
+        384,
+        391,
+        414,
+        426,
+        429,
+        433,
+        460,
+        466,
+        473,
+        483,
+        500,
+        511,
+        512,
+        543,
+        565,
+        570,
+        576,
+        583,
+        601,
+        619,
+        620,
+        630,
+        640,
+        653,
+        662,
+        675,
+        686,
+        697,
+        714,
+        723,
+        732,
+        741,
+        752,
+        767,
+        768,
+        782,
+        787,
+        807,
+        809,
+        828,
+        845,
+        852,
+        858,
+        866,
+        881,
+        895,
+        907,
+        917,
+        920,
+        932,
+        946,
+        959,
+        961,
+        966,
+        1000,
+        1023,
+        1024,
+        1047,
+        1081,
+        1086,
+        1088,
+        1101,
+        1115,
+        1127,
+        1130,
+        1140,
+        1152,
+        1166,
+        1181,
+        1189,
+        1195,
+        1202,
+        1219,
+        1238,
+        1240,
+        1260,
+        1265,
+        1279,
+        1280,
+        1295,
+        1306,
+        1315,
+        1324,
+        1333,
+        1350,
+        1361,
+        1372,
+        1385,
+        1394,
+        1407,
+        1417,
+        1427,
+        1428,
+        1446,
+        1464,
+        1471,
+        1477,
+        1482,
+        1504,
+        1535,
+        1536,
+        1547,
+        1564,
+        1574,
+        1581,
+        1587,
+        1614,
+        1618,
+        1621,
+        1633,
+        1656,
+        1663,
+        1671,
+        1681,
+        1690,
+        1704,
+        1716,
+        1727,
+        1732,
+        1737,
+        1762,
+        1791,
+        1797,
+        1814,
+        1817,
+        1834,
+        1840,
+        1855,
+        1859,
+        1864,
+        1892,
+        1919,
+        1922,
+        1932,
+        1953,
+        1983,
+        1999,
+        2000,
+        2007,
+        2011,
+        2013,
+        2014,
+        2023,
+        2027,
+        2029,
+        2030,
+        2035,
+        2037,
+        2038,
+        2041,
+        2042,
+        2044
+      ]
+    }
+  ],
+  "total_domination_witness_checks": [
+    {
+      "dimension": 4,
+      "witness_size": 4,
+      "covered_by_open_neighborhoods": 16
+    },
+    {
+      "dimension": 5,
+      "witness_size": 8,
+      "covered_by_open_neighborhoods": 32
+    },
+    {
+      "dimension": 6,
+      "witness_size": 14,
+      "covered_by_open_neighborhoods": 64
+    },
+    {
+      "dimension": 7,
+      "witness_size": 24,
+      "covered_by_open_neighborhoods": 128
+    },
+    {
+      "dimension": 8,
+      "witness_size": 32,
+      "covered_by_open_neighborhoods": 256
+    },
+    {
+      "dimension": 9,
+      "witness_size": 64,
+      "covered_by_open_neighborhoods": 512
+    },
+    {
+      "dimension": 12,
+      "witness_size": 384,
+      "covered_by_open_neighborhoods": 4096
+    }
+  ],
+  "direct_optimal_coloring_search": [
+    {
+      "dimension": 1,
+      "minimum_colors": 2,
+      "color_classes": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "dimension": 2,
+      "minimum_colors": 2,
+      "color_classes": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "dimension": 3,
+      "minimum_colors": 4,
+      "color_classes": [
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ]
+    },
+    {
+      "dimension": 4,
+      "minimum_colors": 6,
+      "color_classes": [
+        [
+          0,
+          3,
+          5,
+          10,
+          12,
+          15
+        ],
+        [
+          1,
+          2,
+          4,
+          11,
+          13,
+          14
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ]
+    }
+  ],
+  "independent_Q5_coloring_enumeration": {
+    "minimum_colors": 10,
+    "four_class_union_counts_by_parity": [
+      40,
+      40
+    ],
+    "four_class_union_sizes": [
+      4
+    ],
+    "compatible_pairs_for_one_inactive_class": 0,
+    "color_classes": [
+      [
+        0
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        15
+      ],
+      [
+        16
+      ],
+      [
+        23
+      ],
+      [
+        24
+      ],
+      [
+        31
+      ],
+      [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        17,
+        18,
+        20,
+        27,
+        29,
+        30
+      ],
+      [
+        1,
+        2,
+        4,
+        11,
+        13,
+        14,
+        19,
+        21,
+        22,
+        25,
+        26,
+        28
+      ]
+    ]
+  },
+  "exceptional_Q6_independent_sets": {
+    "independent_sets_by_size": {
+      "32": 2,
+      "31": 64,
+      "30": 992
+    },
+    "mixed_parity_sets": 0
+  },
+  "dimension_lift_checks": [
+    {
+      "source_dimension": 4,
+      "target_dimension": 8,
+      "witness_size": 32,
+      "vertices_checked": 256
+    },
+    {
+      "source_dimension": 4,
+      "target_dimension": 9,
+      "witness_size": 64,
+      "vertices_checked": 512
+    },
+    {
+      "source_dimension": 5,
+      "target_dimension": 10,
+      "witness_size": 128,
+      "vertices_checked": 1024
+    },
+    {
+      "source_dimension": 5,
+      "target_dimension": 11,
+      "witness_size": 256,
+      "vertices_checked": 2048
+    },
+    {
+      "source_dimension": 6,
+      "target_dimension": 12,
+      "witness_size": 448,
+      "vertices_checked": 4096
+    },
+    {
+      "source_dimension": 6,
+      "target_dimension": 13,
+      "witness_size": 896,
+      "vertices_checked": 8192
+    },
+    {
+      "source_dimension": 7,
+      "target_dimension": 14,
+      "witness_size": 1536,
+      "vertices_checked": 16384
+    },
+    {
+      "source_dimension": 7,
+      "target_dimension": 15,
+      "witness_size": 3072,
+      "vertices_checked": 32768
+    },
+    {
+      "source_dimension": 8,
+      "target_dimension": 16,
+      "witness_size": 4096,
+      "vertices_checked": 65536
+    },
+    {
+      "source_dimension": 8,
+      "target_dimension": 17,
+      "witness_size": 8192,
+      "vertices_checked": 131072
+    }
+  ],
+  "density_induction_base": [
+    {
+      "dimension": 8,
+      "witness_size": 32,
+      "normalized_bound": "9/8"
+    },
+    {
+      "dimension": 9,
+      "witness_size": 64,
+      "normalized_bound": "5/4"
+    },
+    {
+      "dimension": 10,
+      "witness_size": 128,
+      "normalized_bound": "11/8"
+    },
+    {
+      "dimension": 11,
+      "witness_size": 256,
+      "normalized_bound": "3/2"
+    },
+    {
+      "dimension": 12,
+      "witness_size": 384,
+      "normalized_bound": "39/32"
+    },
+    {
+      "dimension": 13,
+      "witness_size": 768,
+      "normalized_bound": "21/16"
+    },
+    {
+      "dimension": 14,
+      "witness_size": 1536,
+      "normalized_bound": "45/32"
+    },
+    {
+      "dimension": 15,
+      "witness_size": 3072,
+      "normalized_bound": "3/2"
+    }
+  ],
+  "last_dimension_arithmetically_checked": 64,
+  "exact_values_from_the_theorem_and_published_domination_numbers": [
+    {
+      "dimension": 4,
+      "total_domination_number": 4,
+      "total_dominator_chromatic_number": 6
+    },
+    {
+      "dimension": 5,
+      "total_domination_number": 8,
+      "total_dominator_chromatic_number": 10
+    },
+    {
+      "dimension": 6,
+      "total_domination_number": 14,
+      "total_dominator_chromatic_number": 16
+    },
+    {
+      "dimension": 7,
+      "total_domination_number": 24,
+      "total_dominator_chromatic_number": 26
+    },
+    {
+      "dimension": 8,
+      "total_domination_number": 32,
+      "total_dominator_chromatic_number": 34
+    },
+    {
+      "dimension": 9,
+      "total_domination_number": 64,
+      "total_dominator_chromatic_number": 66
+    }
+  ]
+}
